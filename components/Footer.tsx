@@ -1,20 +1,16 @@
 import ButtonLink from "./shared/buttons/ButtonLink";
 import Icon from "./shared/Icon";
-import { getTranslations } from "next-intl/server";
+
 import Image from "next/image";
 
 const Footer = async () => {
-  const t = await getTranslations("footer");
-
   return (
     <footer className="">
       <div className=" bg-accent text-white">
         <div className="container py-20">
           <div className="flex flex-col sm:flex-row sm:items-center gap-4">
             {" "}
-            <p className="text-lg font-bold sm:border-r-2 pr-16">
-              {t(`contact`)}{" "}
-            </p>
+            <p className="text-lg font-bold sm:border-r-2 pr-16"></p>
             <div className="sm:pl-16">E-mail: komisja.latam@ozzip.pl</div>
             <div className="flex gap-4 sm:ml-auto">
               <ButtonLink
@@ -31,8 +27,6 @@ const Footer = async () => {
         </div>
       </div>
       <div className="container  py-20 flex flex-col gap-20 md:flex-row">
-        <p className=" flex-2">{t("subheader")}</p>
-
         <div className="flex-1">
           <div className=" w-full">
             <Image
@@ -44,7 +38,7 @@ const Footer = async () => {
               sizes="100vw"
             />
           </div>
-          <p className="mt-10">{t("ministryMessage")}</p>
+
           <ButtonLink
             target="_blank"
             link={
@@ -53,7 +47,6 @@ const Footer = async () => {
             variant="underline"
             className="flex items-center gap-4 text-left"
           >
-            {t("ministryLink")}
             {
               <Icon
                 icon={"arrow"}

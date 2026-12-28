@@ -8,7 +8,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "generate:types": "payload generate:types"
+    "generate:types": "payload generate:types",
+    "migrate": "payload migrate",
+    "build:production": "payload migrate && next build"
   },
   "dependencies": {
     "@payloadcms/db-postgres": "^3.97.0",
