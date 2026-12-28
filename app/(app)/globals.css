@@ -1,0 +1,161 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #b91c25;
+  --color-accent-dark: #930000;
+  --color-accent-light: #f19e9d;
+  --color-accent-lighter: #ffb3b3;
+  --color-accent-opacity: #ff8b8b;
+
+  --color-bg: #f5f1e8;
+  --color-bg-dark: #ff881b;
+  --color-bg-light: rgb(251 251 251);
+
+  --color-font: #202020;
+  --color-gray-primary: #9b9d96;
+  --color-gray-light: #f4f4f4;
+  --color-gray-dark: #5c5c5c;
+  --color-error: rgb(231 0 0);
+  --color-succes: oklch(62.7% 0.194 149.214);
+
+  --text-2xs: 1rem;
+  --text-xs: 1.2rem;
+  --text-sm: 1.4rem;
+  --text-base: 1.6rem;
+  --text-lg: 2.3rem;
+  --text-lg-plus: 2.8rem;
+  --text-xl: 4rem;
+  --text-2xl: 4rem;
+  --text-3xl: 11rem;
+
+  --spacing-sm: 2rem;
+  --spacing-md: 3.2rem;
+  --spacing-lg: 5rem;
+
+  --radius-sm: 0.5rem;
+  --radius-md: 1.8rem;
+  --radius-lg: 3.5rem;
+
+  --shadow-default: 0 0.4rem 1.2rem rgb(0 0 0 /0.1);
+
+  --breakpoint-sm: 500px;
+  --breakpoint-md: 750px;
+  --breakpoint-lg: 900px;
+  --breakpoint-xl: 1200px;
+
+  --animate-toast-in: toast-in 0.3s ease-out forwards;
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(1rem);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+:root {
+  --max-width: 1322px;
+}
+
+@media (min-width: 900px) {
+  :root {
+    --text-lg-plus: 3.5rem;
+    --text-xl: 4.7rem;
+    --text-2xl: 6rem;
+    --text-3xl: 12rem;
+  }
+}
+
+html {
+  font-size: 62.5%;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-size: var(--text-base);
+  color: var(--color-font);
+  font-family: var(--font-inter);
+  background-color: var(--color-bg);
+}
+
+h1,
+h2 {
+  font-family: var(--font-haettenschweiler);
+  /* line-height: 0.9;
+  letter-spacing: 1; */
+}
+
+h3 {
+  font-weight: 800;
+}
+
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-inline: auto;
+  padding-inline: 2rem;
+}
+
+.container-sm {
+  width: 100%;
+  max-width: 900px;
+  margin-inline: auto;
+  padding-inline: 2rem;
+}
+
+/* btns */
+
+.btn-primary {
+  @apply border border-accent bg-accent px-12 py-2 text-white hover:!bg-white hover:text-accent;
+}
+
+.btn-primary-rounded {
+  @apply border border-accent bg-accent px-4 py-2 text-sm text-white hover:bg-white hover:text-accent md:px-8;
+}
+
+.btn-empty-white {
+  @apply border border-white px-4 py-2 text-sm text-white hover:bg-white md:px-8;
+}
+
+.btn-empty-acccent {
+  @apply border border-accent px-4 py-2 text-sm text-accent hover:bg-accent hover:text-white md:px-8;
+}
+
+.btn-underline {
+  @apply border-b border-transparent text-accent hover:border-b-accent;
+}
+
+.box-shadow {
+  box-shadow: 0px 0px 21px -14px rgba(0, 0, 0, 0.75);
+}
+
+/* .docx-preview-container {
+  width: 100%;
+  min-width: 0;
+}
+
+.docx-preview-container .docx-wrapper {
+  background: transparent !important;
+  padding: 0 !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.docx-preview-container .docx-wrapper > section.docx {
+  background: white !important;
+  box-shadow: 0px 0px 12px 2px rgba(0, 0, 0, 0.3);
+  margin: 0 auto 20px !important;
+  flex-shrink: 0;
+  padding: 0 !important;
+}
+
+.docx-placeholder {
+  color: #dc2626 !important;
+  font-weight: 600;
+} */
